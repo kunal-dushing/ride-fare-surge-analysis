@@ -1,0 +1,12 @@
+
+Ride Fare Surge Analysis Summary
+
+Total rides analyzed: 637976
+Average fare: 16.55
+Average surge multiplier: 1.02
+Surge rides: 20975
+Surge percentage: 3.29%
+
+Highest average surge hour: 13
+Highest average surge day: Tuesday
+Highest average surge pickup location: Back Bay

@@ -1,0 +1,30 @@
+# Large data files - do NOT commit these
+data/rides.csv
+Outputs/cleaned_rides.csv
+Sql/rides.db
+Sql/rides_clean.db
+Sql/rides_cleaned.db
+Sql/rides_cleaned.db-journal
+
+# Power BI file (large binary)
+Dashboard/ride_fare_surge_dashboard.pbix
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.swp
