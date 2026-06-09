@@ -2,7 +2,7 @@
 
 An interactive analytics dashboard for Uber & Lyft surge pricing in Boston (Nov–Dec 2018).
 
-**Live Demo:** [Deploy link here after Vercel setup]
+**Live Demo:** [https://kd-surge-analysis.vercel.app/]
 
 ## Features
 - 637,976 rides analyzed from real dataset
